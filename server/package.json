@@ -1,0 +1,23 @@
+{
+  "name": "hotel-site-server",
+  "version": "1.0.0",
+  "description": "Backend API for SunWave Beach Hotel",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.9.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^6.10.0",
+    "multer": "^2.0.2",
+    "streamifier": "^0.1.1",
+    "stripe": "^17.4.0"
+  }
+}

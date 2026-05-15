@@ -1,0 +1,3 @@
+# Use same line endings everywhere so Windows/Mac/Linux don't see "many changes"
+* text=auto eol=lf
+*.{cmd,bat} text eol=crlf

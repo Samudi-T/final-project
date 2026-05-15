@@ -1,0 +1,16 @@
+{
+  "name": "hotel-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SunWave Beach Hotel - client and server",
+  "scripts": {
+    "client": "cd client && npm run dev",
+    "server": "cd server && npm run dev",
+    "client:build": "cd client && npm run build",
+    "client:preview": "cd client && npm run preview",
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "dependencies": {
+    "vite": "^8.0.11"
+  }
+}

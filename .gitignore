@@ -1,0 +1,22 @@
+# Dependencies – do not commit (everyone runs npm install themselves)
+node_modules/
+
+# Environment – each person has their own (copy from .env.example)
+.env
+.env.local
+.env.*.local
+
+# Build and cache
+dist/
+build/
+.vite/
+*.local
+
+# Logs and OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE (optional – uncomment if you want to ignore)
+# .vscode/
+# .idea/
