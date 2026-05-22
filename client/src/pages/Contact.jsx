@@ -56,7 +56,7 @@ const Contact = () => {
             Contact Us
           </h1>
           <p className="text-xl text-gray-600">
-            We'd love to hear from you. Get in touch with us!
+            We'd love to hear from you. Get in touch with us.!
           </p>
         </div>
 
